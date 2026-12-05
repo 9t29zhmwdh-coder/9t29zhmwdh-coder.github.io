@@ -11,6 +11,7 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 - Link previews: `og:image` now points to a 1200×630 JPEG instead of an SVG.
 - The CodeQL link led to a page that returns 404 without a GitHub sign-in. It now opens the public workflow page.
+- Hero: the line above the headline shifted when the shake animation started, because its word spacing changed.
 - "CodeQL and Dependabot on all repos" was too broad. It now says tool repos.
 
 ### Added

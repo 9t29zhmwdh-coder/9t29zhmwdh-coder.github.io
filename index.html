@@ -133,6 +133,9 @@ nav.scrolled{border-bottom-color:var(--ld);box-shadow:0 6px 20px -12px rgba(0,0,
 .hero-g{display:grid;grid-template-columns:1fr .82fr;gap:52px;align-items:center}
 .eyebrow{font-family:var(--fm);font-size:.73rem;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);display:inline-flex;align-items:center;gap:.55em;margin-bottom:18px}
 .eyebrow::before{content:"";width:15px;height:1px;background:currentColor;display:inline-block}
+/* Das Beben zerlegt die Hero-Zeile in Wort-Spans. In einem Flex-Container fielen dabei die Leerzeichen weg und die Wörter verrutschten, deshalb hier normaler Textfluss. */
+.hero .eyebrow{display:block}
+.hero .eyebrow::before{vertical-align:middle;margin-right:.55em}
 .hero h1{font-family:var(--fd);font-weight:700;font-size:clamp(1.85rem,3.4vw,2.85rem);letter-spacing:-.022em;line-height:1.16;color:#efe9dd;margin-bottom:16px}
 .hero h1 .hl{color:var(--teal)}
 .lead{font-size:.97rem;color:rgba(239,233,221,.62);max-width:50ch;margin-bottom:28px;line-height:1.65}

@@ -5,6 +5,19 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+## [0.12.0] - 2026-12-31
+
+### Changed
+
+- raystudio.ch is now the site of my series Atomic Wasteland Stories: title video, title song, first trailer, characters with spoken greetings, a town map, the vehicles and the state of production. The page is in German.
+- Privacy policy, legal notice and `PRIVACY.md` describe the new page.
+- The content security policy no longer allows inline scripts, and only the contact form may connect to another host.
+
+### Removed
+
+- The portfolio with its live examples, DNS and mail checks, weather tile and RepoLedger preview. It stays available as release v0.11.2.
+- The fonts Space Grotesk, Inter and JetBrains Mono, replaced by Bevan and Overpass.
+
 ## [0.11.2] - 2026-12-05
 
 ### Fixed

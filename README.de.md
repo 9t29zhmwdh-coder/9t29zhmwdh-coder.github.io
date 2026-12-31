@@ -5,15 +5,16 @@
 
 [🇬🇧 English Version](README.md)
 
-**Der Quellcode von [raystudio.ch](https://raystudio.ch), wo die Tools aus diesem Account vorgestellt werden.**
+**Der Quellcode von [raystudio.ch](https://raystudio.ch), der Seite meiner Serie Atomic Wasteland Stories.**
 
 Die Seite selbst ist die Sache; dieses Repository ist das, woraus sie gebaut
-wird. Eine statische GitHub-Pages-Seite, deutsch und englisch, ausgeliefert
-durch einen Push auf den Standardbranch.
+wird. Eine statische GitHub-Pages-Seite auf Deutsch, reines HTML, CSS und
+JavaScript ohne Build-Schritt, ausgeliefert durch einen Merge in den
+Standardbranch.
 
 **Nichts für dich, wenn** du wegen der Tools hier bist. Die liegen in den
-übrigen Repositories dieses Accounts, oder auf der Seite selbst, die sich
-leichter liest als eine Repository-Liste.
+übrigen Repositories dieses Accounts und sind unten aufgelistet. Die frühere
+Portfolio-Seite ist das Release [v0.11.2](https://github.com/9t29zhmwdh-coder/9t29zhmwdh-coder.github.io/releases/tag/v0.11.2).
 
 ![RayStudio Website](docs/screenshot.png)
 
@@ -83,8 +84,8 @@ Alle Repos folgen denselben öffentlichen **[Engineering-Standards](https://gith
 
 ---
 
-**Author:** [Rafael Yilmaz](https://github.com/9t29zhmwdh-coder) · **Status:** Active · **Last Updated:** Juli 2026
+**Author:** [Rafael Yilmaz](https://github.com/9t29zhmwdh-coder) · **Status:** Active · **Last Updated:** Dezember 2026
 
 ## Quellenangaben
 
-Die Linux-Kachel verwendet den Pinguin Tux von Larry Ewing, Simon Budig und Garrett LeSage (frei nutzbar mit Namensnennung). Namen und Bilder von Windows, Apple, AdGuard, Home Assistant und UniFi gehören ihren Inhabern und werden nur gezeigt, um unterstützte Plattformen und Produkte zu benennen.
+Der Code steht unter der MIT-Lizenz. Figuren, Bilder, Videos und Musik von Atomic Wasteland Stories nicht: alle Rechte vorbehalten. Die Schriften Bevan und Overpass stehen unter der SIL Open Font License 1.1.

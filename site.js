@@ -107,12 +107,12 @@
 
   /* Stadt: Name, Position in Prozent des Bilds, Bild, Text */
   var P=[
-    ["Main Street",48,84,"main-street","Eine einzige lange Strasse, vom Südeingang bis zur Mine. Hier läuft sich jeder über den Weg."],
+    ["Main Street",47.6,93,"main-street","Eine einzige lange Strasse, vom Südeingang bis zur Mine. Hier läuft sich jeder über den Weg."],
     ["Mine",51.8,21.5,"ort-mine","Am Nordende der Main Street, ausserhalb des Zauns. Was darin ist, erzähle ich später."],
     ["Villa",30.9,29.5,"figur-augustus","Hier wohnt und arbeitet Augustus Finch, mit weissen Säulen und Blick auf die Felsen."],
     ["Sheriff",44.6,44,"figur-ray","Rays Büro an der grossen Kreuzung. Das Gefängnis ist gleich angebaut."],
     ["Diner",56.6,45,"figur-tanja","Tanjas Diner mit den roten Hockern. Ihr Hotel steht direkt dahinter."],
-    ["Quelle",77.8,44,"ort-quelle","Tanjas Haus, ihr Garten und das Wasser der Stadt."],
+    ["Quelle",78.2,45.6,"ort-quelle","Tanjas Haus, ihr Garten und das Wasser der Stadt."],
     ["Saloon",44.4,51.5,"figur-amos","Amos stellt dem Sheriff den Kaffee hin, bevor er fragt."],
     ["Werkstatt",36.5,68.5,"figur-dot","Dots Werkstatt am Südeingang der Stadt, mit dem Schrottplatz gleich daneben."],
     ["Tankstelle",59.7,73,"tankstelle","Atomic Fuel, mit zwei Zapfsäulen aus Chromstahl."]

@@ -5,15 +5,15 @@
 
 [🇩🇪 Deutsche Version](README.de.md)
 
-**The source of [raystudio.ch](https://raystudio.ch), where the tools in this account are presented.**
+**The source of [raystudio.ch](https://raystudio.ch), the home of my series Atomic Wasteland Stories.**
 
 The site itself is the point; this repository is what it is built from. A
-static GitHub Pages site, German and English, deployed by pushing to the
-default branch.
+static GitHub Pages site in German, plain HTML, CSS and JavaScript without a
+build step, deployed by merging into the default branch.
 
 **Not for you if** you came looking for the tools. They live in the other
-repositories in this account, or on the site itself, which is easier to read
-than a repository listing.
+repositories in this account and are listed below. The previous portfolio site
+is release [v0.11.2](https://github.com/9t29zhmwdh-coder/9t29zhmwdh-coder.github.io/releases/tag/v0.11.2).
 
 ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-live-brightgreen?logo=github)
 ![Platform](https://img.shields.io/badge/Platform-Web-lightgrey?logo=googlechrome)
@@ -86,8 +86,8 @@ All repos follow the same public **[engineering standards](https://github.com/9t
 
 ---
 
-**Author:** [Rafael Yilmaz](https://github.com/9t29zhmwdh-coder) · **Status:** Active · **Last Updated:** Juli 2026
+**Author:** [Rafael Yilmaz](https://github.com/9t29zhmwdh-coder) · **Status:** Active · **Last Updated:** December 2026
 
 ## Credits
 
-The Linux tile uses the Tux penguin by Larry Ewing, Simon Budig and Garrett LeSage (free to use with attribution). Windows, Apple, AdGuard, Home Assistant and UniFi names and images belong to their owners and are shown only to name the platforms and products supported.
+The code is under the MIT licence. Characters, images, videos and music of Atomic Wasteland Stories are not: all rights reserved. The fonts Bevan and Overpass are under the SIL Open Font License 1.1.

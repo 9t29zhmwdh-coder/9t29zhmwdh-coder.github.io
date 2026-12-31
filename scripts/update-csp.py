@@ -19,13 +19,13 @@ def build_policy(html):
     )
     return "; ".join([
         "default-src 'none'",
-        "script-src 'self' %s https://challenges.cloudflare.com" % hashes,
-        # style-Attribute im Markup und im Skript brauchen 'unsafe-inline'
+        " ".join(filter(None, ["script-src 'self'", hashes, "https://challenges.cloudflare.com"])),
+        # Das Turnstile-Widget setzt eigene Inline-Styles
         "style-src 'self' 'unsafe-inline'",
-        "img-src 'self' data:",
+        "img-src 'self'",
         "font-src 'self'",
         "media-src 'self'",
-        "connect-src 'self' https://raystudio-contact.raystudio.workers.dev https://dns.google https://cloudflare-dns.com https://api.github.com",
+        "connect-src https://raystudio-contact.raystudio.workers.dev",
         "frame-src https://challenges.cloudflare.com",
         "object-src 'none'",
         "base-uri 'self'",
